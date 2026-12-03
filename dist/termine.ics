@@ -24,43 +24,43 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-01-03-1900-heimatabend@trachtengruppe-schoemberg.de
-DTSTAMP:20261203T211827Z
+DTSTAMP:20261203T212320Z
 DTSTART;TZID=Europe/Berlin:20260103T190000
 DTEND;TZID=Europe/Berlin:20260103T210000
 SUMMARY:Heimatabend
 LOCATION:Lauterbach im Schwarzwald
 DESCRIPTION:Mit der Musikgruppe
-URL:https://trachtengruppe-schoemberg.de/termine/2026/
+URL:https://p1xl5.github.io/tgs-deploy/termine/2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-03-01-1000-gauversammlung@trachtengruppe-schoemberg.de
-DTSTAMP:20261203T211827Z
+DTSTAMP:20261203T212320Z
 DTSTART;TZID=Europe/Berlin:20260301T100000
 DTEND;TZID=Europe/Berlin:20260301T120000
 SUMMARY:Gauversammlung
 LOCATION:Flözlingen
 DESCRIPTION:Alle Gruppen
-URL:https://trachtengruppe-schoemberg.de/termine/2026/
+URL:https://p1xl5.github.io/tgs-deploy/termine/2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-03-26-2000-jahreshauptversammlung@trachtengruppe-schoemberg.de
-DTSTAMP:20261203T211827Z
+DTSTAMP:20261203T212320Z
 DTSTART;TZID=Europe/Berlin:20260326T200000
 DTEND;TZID=Europe/Berlin:20260326T220000
 SUMMARY:Jahreshauptversammlung
 LOCATION:Hengstbergstüble des WSV Schömberg e. V.\, Bühläckerstraße 14
 DESCRIPTION:Alle Gruppen
-URL:https://trachtengruppe-schoemberg.de/termine/2026/
+URL:https://p1xl5.github.io/tgs-deploy/termine/2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-04-25-1930-musig-xang-on-danz-20-wirtshausabend@trachtengruppe-sch
  oemberg.de
-DTSTAMP:20261203T211827Z
+DTSTAMP:20261203T212320Z
 DTSTART;TZID=Europe/Berlin:20260425T193000
 DTEND;TZID=Europe/Berlin:20260425T213000
 SUMMARY:„Musig\, Xang on Danz“ – 20. Wirtshausabend
 LOCATION:Hengstbergstüble des WSV Schömberg e. V.\, Bühläckerstraße 14
 DESCRIPTION:Erwachsene und Musik. Saalöffnung 18 Uhr
-URL:https://trachtengruppe-schoemberg.de/termine/2026/
+URL:https://p1xl5.github.io/tgs-deploy/termine/2026/
 END:VEVENT
 END:VCALENDAR
