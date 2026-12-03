@@ -1,0 +1,9 @@
+ErrorDocument 404 /404.html
+AddType text/calendar .ics
+AddDefaultCharset utf-8
+
+RedirectMatch 301 ^/home/top-navigation/(impressum|datenschutz|kontakt)\.html$ /$1/
+RedirectMatch 301 ^/home/(die-tracht|termine|presse|nachwuchs|stubenmusik|festschrift|skulptur|mitmachen|links)\.html$ /$1/
+RedirectMatch 301 ^/cms/termine.*\.html$ /termine/
+RedirectMatch 301 ^/cms/(die-tracht|kontakt|impressum)\.html$ /$1/
+RedirectMatch 301 ^/(cms|home)/ /
