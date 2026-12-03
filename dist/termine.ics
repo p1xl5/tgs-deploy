@@ -24,7 +24,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:2026-01-03-1900-heimatabend@trachtengruppe-schoemberg.de
-DTSTAMP:20261203T211531Z
+DTSTAMP:20261203T211827Z
 DTSTART;TZID=Europe/Berlin:20260103T190000
 DTEND;TZID=Europe/Berlin:20260103T210000
 SUMMARY:Heimatabend
@@ -34,7 +34,7 @@ URL:https://trachtengruppe-schoemberg.de/termine/2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-03-01-1000-gauversammlung@trachtengruppe-schoemberg.de
-DTSTAMP:20261203T211531Z
+DTSTAMP:20261203T211827Z
 DTSTART;TZID=Europe/Berlin:20260301T100000
 DTEND;TZID=Europe/Berlin:20260301T120000
 SUMMARY:Gauversammlung
@@ -44,7 +44,7 @@ URL:https://trachtengruppe-schoemberg.de/termine/2026/
 END:VEVENT
 BEGIN:VEVENT
 UID:2026-03-26-2000-jahreshauptversammlung@trachtengruppe-schoemberg.de
-DTSTAMP:20261203T211531Z
+DTSTAMP:20261203T211827Z
 DTSTART;TZID=Europe/Berlin:20260326T200000
 DTEND;TZID=Europe/Berlin:20260326T220000
 SUMMARY:Jahreshauptversammlung
@@ -55,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:2026-04-25-1930-musig-xang-on-danz-20-wirtshausabend@trachtengruppe-sch
  oemberg.de
-DTSTAMP:20261203T211531Z
+DTSTAMP:20261203T211827Z
 DTSTART;TZID=Europe/Berlin:20260425T193000
 DTEND;TZID=Europe/Berlin:20260425T213000
 SUMMARY:„Musig\, Xang on Danz“ – 20. Wirtshausabend
